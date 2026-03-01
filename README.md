@@ -185,13 +185,7 @@ I believe in:
 - **Adopted across delivery, product, and engineering workflows**
 - **Built to solve real execution problems, not demo problems**
 - **Used in high-pressure, multi-sprint, multi-client environments**
-
-This profile represents **live systems under real usage**, not experimental repositories.
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=sarivoli&hide_border=true" />
-</p>
-
+  
 ---
 
 ## 🏆 What Differentiates Me
