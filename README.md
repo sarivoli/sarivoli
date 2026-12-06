@@ -3,219 +3,175 @@
 </p>
 
 <h1 align="center">Arivoli S</h1>
-<h3 align="center">Product & Delivery Leader | System Builder | Engineering Excellence Advocate</h3>
+<h3 align="center">AI Product & Delivery Leader · Building the agents, skills and systems that make teams ship faster</h3>
 
 <p align="center">
   <b>Lead • Build • Deliver</b><br/>
-  Designing systems. Driving outcomes. Building products that scale.
+  I turn AI from a demo into a repeatable way of working, with a human approving every step.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sarivoli/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Arivoli%20S-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="https://www.youtube.com/winarivoli" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-WinArivoli-red?style=for-the-badge&logo=youtube"/>
-  </a>
-  <a href="https://www.arivoli.in" target="_blank">
-    <img src="https://img.shields.io/badge/Blog-arivoli.in-black?style=for-the-badge&logo=google-chrome"/>
-  </a>
-  <a href="mailto:arivoli@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-darkgreen?style=for-the-badge&logo=gmail"/>
-  </a>
+  <a href="https://www.linkedin.com/in/sarivoli/"><img src="https://img.shields.io/badge/LinkedIn-Arivoli%20S-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.youtube.com/winarivoli"><img src="https://img.shields.io/badge/YouTube-WinArivoli-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="https://www.arivoli.in"><img src="https://img.shields.io/badge/Blog-arivoli.in-F57C00?style=for-the-badge&logo=rss&logoColor=white" alt="Blog"/></a>
+  <a href="mailto:arivoli@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-166534?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
 
-## 👋 About Me
+## 👋 Hi, I'm Arivoli
 
-I am a **Product & Delivery Leader who builds systems, not just code**.
+I lead product and delivery, and I **build the AI systems my teams actually use**.
 
-My core strength lies in operating at the intersection of:
-- **Leadership & Ownership**
-- **Product Thinking & Architecture**
-- **Delivery Excellence & Governance**
-- **Hands-on System Building**
+Most AI talk stops at a chat window. I work on the harder part: wiring agents, skills and
+automation into the real software delivery lifecycle (Jira, Git, CI, code review, release and
+communication) so the result is **predictable, auditable and owned by people**.
 
-I specialize in transforming **complex delivery environments into predictable, scalable systems** by combining strong execution discipline with thoughtful product design.
-
-I do not just manage teams — I **design operating models, build tools, and engineer execution frameworks** that make success repeatable.
-
----
-
-## 🎯 What I Do
-
-- **Product & Delivery Leadership** – Owning outcomes across multi-team, multi-client programs  
-- **System Building** – Designing internal products, accelerators, and automation frameworks  
-- **Sprint & Release Governance** – Scope discipline, quality gates, delivery predictability  
-- **Process Engineering** – Creating checklists, metrics, escalation models, and execution playbooks  
-- **Stakeholder Leadership** – Clear, confident communication with leadership and clients  
+| | |
+|---|---|
+| 🧭 **Lead** | Owning outcomes across multi-team, multi-client programs and setting the operating model for AI-assisted delivery |
+| 🛠 **Build** | Shipping open-source agents, skills and internal products, not slideware |
+| 🚀 **Deliver** | Quality gates, human approval checkpoints and release discipline so AI speed does not cost quality |
 
 ---
 
-## 🚀 Products & Flagship Work
+## 🤖 AI Projects (open source)
 
-### 🔹 MarkDeck – *Plain Text to Professional Presentations*
+<table>
+<tr>
+<td width="50%" valign="top">
 
-> A developer-first presentation engine that converts Markdown into clean, professional slide decks.
+### 🔹 SDLC AI Toolkit
+**From a Jira ticket to cross-linked merge requests, with you approving every step.**
 
-**Why it exists:**  
-Because developers should never struggle with PowerPoint.
+<a href="https://github.com/sarivoli/sdlc-ai-toolkit">
+  <img src="https://raw.githubusercontent.com/sarivoli/sdlc-ai-toolkit/main/docs/assets/banner.png" alt="SDLC AI Toolkit" width="100%"/>
+</a>
 
-**Key Capabilities:**
-- Markdown → Slide deck transformation
-- Theme-driven layouts
-- CI/CD friendly workflows
-- Developer productivity focused
-- Built for speed, consistency, and scale
+Agents, skills and templates that make **GitHub Copilot in VS Code** run your team's SDLC across
+**many repositories at once**. Give it a ticket key and it reads the ticket, analyses impact,
+plans, **waits for your approval**, implements, runs the quality gate, makes disciplined commits,
+opens linked GitLab MRs and updates Jira.
 
-**Positioning:**  
-Productivity accelerator for engineers, architects, and product teams.
+- 7 agents and 11 skills covering the full ticket lifecycle
+- Human checkpoints before editing, pushing or touching Jira. Nothing is merged or force-pushed
+- Full-stack impact analysis and QA hand-off notes
+- Automatic work journal with daily, weekly and monthly reports
+- Config-driven quality gate: missing tools are reported as missing, never as passed
 
-🔗 Release Notes:  
-https://github.com/sarivoli/common/blob/main/markdeck/RELEASE_NOTES.md
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?logo=githubcopilot&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?logo=gitlab&logoColor=white)
+![MIT](https://img.shields.io/badge/license-MIT-16A34A)
 
----
+**[⭐ View the repo](https://github.com/sarivoli/sdlc-ai-toolkit)** · **[▶ Trailer](https://youtu.be/7ZHeev0Klwc)**
 
-### 🔹 Ticket360 – *Delivery Intelligence Layer for Jira*
+</td>
+<td width="50%" valign="top">
 
-> A visibility and intelligence platform built on top of Jira for leadership, delivery heads, and execution teams.
+### 🔹 social-post (Claude Code skill)
+**One prompt, every channel. Saved as drafts you publish yourself.**
 
-**Why it exists:**  
-Because leadership should never ask: *“Where are we?”*
+<a href="https://github.com/sarivoli/social-post-skill">
+  <img src="https://raw.githubusercontent.com/sarivoli/social-post-skill/main/docs/assets/banner.jpg" alt="social-post skill" width="100%"/>
+</a>
 
-**Key Capabilities:**
-- JQL Pivot analysis
-- Sprint health dashboards
-- Delivery risk indicators
-- Scope, slippage, and deviation tracking
-- Leadership-level reporting views
+A **Claude Code skill** that turns a topic, project or release into a full content package in
+your voice: X thread, LinkedIn post or carousel, three posters, YouTube Short or video plan,
+animated comic trailer and a Wix blog article, saved as **Buffer and Wix drafts**.
 
-**Positioning:**  
-Delivery governance + execution intelligence.
+- A checker rejects emojis, em dashes and the usual AI tells before anything is saved
+- Intake cards and a brief you approve before any work starts
+- Four house poster styles and thumbnail style picker
+- **Never auto-publishes, schedules or queues**
 
-🔗 Release Notes:  
-https://github.com/sarivoli/common/blob/main/Ticket360/RELEASE_NOTES.md
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-skill-D97757?logo=claude&logoColor=white)
+![Buffer](https://img.shields.io/badge/Buffer-drafts%20only-231F20?logo=buffer&logoColor=white)
+![MIT](https://img.shields.io/badge/license-MIT-16A34A)
 
----
+**[⭐ View the repo](https://github.com/sarivoli/social-post-skill)** · **[▶ Trailer](https://youtube.com/shorts/4v3MD96O6Lk)** · **[📝 Blog post](https://www.arivoli.in/post/socialpostskill)**
 
-### 🔹 NoteWithVS – *Knowledge Capture for Developers*
+</td>
+</tr>
+</table>
 
-> Lightweight, developer-centric note-taking and knowledge management approach.
-
-**Why it exists:**  
-Because context should live with code, not outside it.
-
-**Focus Areas:**
-- Technical notes
-- Architecture thinking
-- Design decisions
-- Developer productivity
-
-🔗 Repo:  
-https://github.com/sarivoli/common/tree/main/notewithvs
-
----
-
-## ✍️ Thought Leadership & Knowledge Sharing
-
-I actively share insights on:
-
-- Engineering productivity
-- Sprint execution excellence
-- Release governance models
-- Delivery risk management
-- AI in delivery acceleration
-- Leadership in execution
-
-### Channels
-
-- **Blog:**  
-  🔗 https://www.arivoli.in
-
-- **YouTube (Demos, explainers, walkthroughs):**  
-  🔗 https://www.youtube.com/winarivoli  
-
-- **LinkedIn (Leadership insights, delivery wins, team recognition):**  
-  🔗 https://www.linkedin.com/in/sarivoli/  
+> **The pattern behind both:** AI does the heavy lifting, a human stays in control of every
+> irreversible step, and the output lands somewhere a team can review it.
 
 ---
 
-## 🧠 Leadership Philosophy
+## 🧱 Delivery Products I Built
 
-> **“Great delivery is not about heroics. It is about systems, ownership, and discipline.”**
+Internal platforms that grew out of real execution problems.
 
-I believe in:
-- Designing **systems that make success repeatable**
-- Building **teams that own outcomes**
-- Creating **processes that scale, not slow**
-- Leading with **clarity, accountability, and intent**
-
----
-
-## 🛠 Technology & Platforms
-
-**Languages**  
-- Python, JavaScript, TypeScript  
-
-**Frameworks & Platforms**  
-- Flask, Angular, React  
-
-**DevOps & Tooling**  
-- Docker, GitHub Actions, CI/CD pipelines  
-
-**Delivery & Governance**  
-- Jira, Confluence, ScriptRunner  
-
-**Analytics & Reporting**  
-- Power BI, Custom delivery dashboards  
-
-**Domains**  
-- Enterprise Healthcare Systems  
-- Compliance-driven platforms  
-- Workflow automation  
-- Large-scale client delivery programs  
+| Product | What it does | Link |
+|---|---|---|
+| **MarkDeck** | Markdown to professional slide decks. Built for developers, CI/CD friendly | [Release notes](https://github.com/sarivoli/common/blob/main/markdeck/RELEASE_NOTES.md) |
+| **Ticket360** | Delivery intelligence layer on Jira: JQL pivots, sprint health, risk and slippage views for leadership | [Release notes](https://github.com/sarivoli/common/blob/main/Ticket360/RELEASE_NOTES.md) |
+| **NoteWithVS** | Markdown note manager for VS Code, so context lives with the code | [Notes](https://github.com/sarivoli/common/tree/main/notewithvs) |
 
 ---
 
-## 📈 Execution & Delivery Impact
+## 🧭 How I Lead AI Adoption
 
-- **Multiple internal products shipped and actively evolved** (MarkDeck, Ticket360, NoteWithVS)
-- **Continuous release cycles with structured release notes and versioning**
-- **Adopted across delivery, product, and engineering workflows**
-- **Built to solve real execution problems, not demo problems**
-- **Used in high-pressure, multi-sprint, multi-client environments**
-  
----
+1. **Start from a real workflow**, not a tool. Find the ticket-to-release steps that burn the most time.
+2. **Encode the team's standards** as agents, skills and templates so quality is built in.
+3. **Keep humans at the gates.** Plan approval, per-repo confirmation, no auto-publish, no auto-merge.
+4. **Measure and report.** Work journals, quality gates and consolidated summaries make AI work visible.
+5. **Ship it open and evolve it.** Versioned releases, release notes and public demos.
 
-## 🏆 What Differentiates Me
-
-- **Leader + Builder mindset** – I don’t just manage, I design and build  
-- **Product orientation** – Internal products, accelerators, frameworks  
-- **Delivery-first thinking** – Execution excellence over theoretical perfection  
-- **System mindset** – Automation, structure, repeatability  
-- **Enterprise maturity** – Comfortable with scale, complexity, and pressure  
+> *"Great delivery is not about heroics. It is about systems, ownership, and discipline."*
 
 ---
 
-## 🤝 Let’s Collaborate
+## 🛠 Tech & Platforms
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?logo=gitlab&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+
+- **AI & agents:** Claude Code skills, GitHub Copilot agents, MCP servers, prompt and workflow design
+- **Delivery & governance:** Sprint and release governance, quality gates, risk and escalation models
+- **Domains:** Enterprise healthcare systems, compliance-driven platforms, workflow automation
+
+---
+
+## ✍️ Thought Leadership
+
+I write and speak about AI in delivery, engineering productivity, release governance and
+leading teams through execution.
+
+- 🌐 **Blog:** [arivoli.in](https://www.arivoli.in)
+- 📺 **YouTube** (demos, trailers, walkthroughs): [WinArivoli](https://www.youtube.com/winarivoli)
+- 💼 **LinkedIn** (leadership insights, delivery wins): [sarivoli](https://www.linkedin.com/in/sarivoli/)
+
+---
+
+## 🤝 Let's Collaborate
 
 I am open to:
 
-- Product partnerships  
-- Delivery transformation initiatives  
-- Architecture & system design discussions  
-- Speaking, mentoring, and knowledge sharing  
-- Advisory roles on execution excellence  
+- AI-assisted delivery and SDLC transformation
+- Product partnerships and advisory on execution excellence
+- Architecture and agent/system design discussions
+- Speaking, mentoring and knowledge sharing
 
-📩 **Email:** arivoli@gmail.com  
-🔗 **LinkedIn:** https://www.linkedin.com/in/sarivoli/  
-📺 **YouTube:** https://www.youtube.com/winarivoli  
-🌐 **Blog:** https://www.arivoli.in  
+📩 [arivoli@gmail.com](mailto:arivoli@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/sarivoli/)
 
 ---
 
 <p align="center">
   <b>From Vision to Impact. From Plan to Delivery.</b><br/>
-  <i>Building systems. Leading outcomes.</i>
+  <i>Building systems. Leading outcomes. Putting AI to work, with people in control.</i>
 </p>
