@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Real workflow, encode standards, human gate, AI builds, quality gate, ship and report, then learn and iterate">
+<defs><linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>
+<style>.t{font-family:"Segoe UI",Helvetica,Arial,sans-serif}.h{font-size:17px;font-weight:700;fill:#f8fafc}.s{font-size:12.5px;fill:#cbd5e1}</style>
+<rect width="1200" height="230" rx="16" fill="#0f172a"/>
+<line x1="194.0" y1="112.0" x2="219.2" y2="112.0" stroke="#475569" stroke-width="2" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<path d="M215.2 106.0 L225.2 112.0 L215.2 118.0 Z" fill="#94a3b8"/>
+<line x1="389.2" y1="112.0" x2="414.4" y2="112.0" stroke="#475569" stroke-width="2" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<path d="M410.4 106.0 L420.4 112.0 L410.4 118.0 Z" fill="#94a3b8"/>
+<line x1="584.4" y1="112.0" x2="609.5999999999999" y2="112.0" stroke="#475569" stroke-width="2" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<path d="M605.5999999999999 106.0 L615.5999999999999 112.0 L605.5999999999999 118.0 Z" fill="#94a3b8"/>
+<line x1="779.5999999999999" y1="112.0" x2="804.8" y2="112.0" stroke="#475569" stroke-width="2" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<path d="M800.8 106.0 L810.8 112.0 L800.8 118.0 Z" fill="#94a3b8"/>
+<line x1="974.8" y1="112.0" x2="1000.0" y2="112.0" stroke="#475569" stroke-width="2" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<path d="M996.0 106.0 L1006.0 112.0 L996.0 118.0 Z" fill="#94a3b8"/>
+<path d="M1088.0 154 V206 H112.0 V158" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="0" to="24" dur="1.2s" repeatCount="indefinite"/></path>
+<path d="M106.0 166 L112.0 156 L118.0 166 Z" fill="#94a3b8"/>
+<text class="t s" x="600.0" y="226" text-anchor="middle" font-style="italic">learn and iterate</text>
+<rect x="30.0" y="70" width="164" height="84" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6.0s" begin="0.0s" keyTimes="0;0.1;1" repeatCount="indefinite"/></rect>
+<text class="t h" x="112.0" y="107" text-anchor="middle">Real workflow</text>
+<text class="t s" x="112.0" y="130" text-anchor="middle">ticket to release</text>
+<text class="t s" x="42.0" y="58" fill="#38bdf8" style="fill:#38bdf8;font-weight:700">01</text>
+<rect x="225.2" y="70" width="164" height="84" rx="14" fill="#1e293b" stroke="#818cf8" stroke-width="2"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6.0s" begin="1.0s" keyTimes="0;0.1;1" repeatCount="indefinite"/></rect>
+<text class="t h" x="307.2" y="107" text-anchor="middle">Encode standards</text>
+<text class="t s" x="307.2" y="130" text-anchor="middle">agents, skills, templates</text>
+<text class="t s" x="237.2" y="58" fill="#818cf8" style="fill:#818cf8;font-weight:700">02</text>
+<rect x="420.4" y="70" width="164" height="84" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="2.5"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6.0s" begin="2.0s" keyTimes="0;0.1;1" repeatCount="indefinite"/></rect>
+<circle cx="570.4" cy="84" r="6" fill="#f59e0b"><animate attributeName="r" values="5;9;5" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text class="t h" x="502.4" y="107" text-anchor="middle">Human gate</text>
+<text class="t s" x="502.4" y="130" text-anchor="middle">approve the plan</text>
+<text class="t s" x="432.4" y="58" fill="#f59e0b" style="fill:#f59e0b;font-weight:700">03</text>
+<rect x="615.5999999999999" y="70" width="164" height="84" rx="14" fill="#1e293b" stroke="#a78bfa" stroke-width="2"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6.0s" begin="3.0s" keyTimes="0;0.1;1" repeatCount="indefinite"/></rect>
+<text class="t h" x="697.5999999999999" y="107" text-anchor="middle">AI builds</text>
+<text class="t s" x="697.5999999999999" y="130" text-anchor="middle">implements and tests</text>
+<text class="t s" x="627.5999999999999" y="58" fill="#a78bfa" style="fill:#a78bfa;font-weight:700">04</text>
+<rect x="810.8" y="70" width="164" height="84" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="2"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6.0s" begin="4.0s" keyTimes="0;0.1;1" repeatCount="indefinite"/></rect>
+<text class="t h" x="892.8" y="107" text-anchor="middle">Quality gate</text>
+<text class="t s" x="892.8" y="130" text-anchor="middle">review and checks</text>
+<text class="t s" x="822.8" y="58" fill="#34d399" style="fill:#34d399;font-weight:700">05</text>
+<rect x="1006.0" y="70" width="164" height="84" rx="14" fill="#1e293b" stroke="#f472b6" stroke-width="2"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="6.0s" begin="5.0s" keyTimes="0;0.1;1" repeatCount="indefinite"/></rect>
+<text class="t h" x="1088.0" y="107" text-anchor="middle">Ship and report</text>
+<text class="t s" x="1088.0" y="130" text-anchor="middle">journal, MRs, summary</text>
+<text class="t s" x="1018.0" y="58" fill="#f472b6" style="fill:#f472b6;font-weight:700">06</text>
+<circle r="7" fill="url(#line)"><animateMotion dur="13.200000000000001s" repeatCount="indefinite" path="M112.0 112.0 L307.2 112.0 L502.4 112.0 L697.5999999999999 112.0 L892.8 112.0 L1088.0 112.0 L1088.0 112.0 V206 H112.0 V112.0"/></circle>
+<circle r="14" fill="#a78bfa" opacity="0.25"><animateMotion dur="13.200000000000001s" repeatCount="indefinite" path="M112.0 112.0 L307.2 112.0 L502.4 112.0 L697.5999999999999 112.0 L892.8 112.0 L1088.0 112.0 L1088.0 112.0 V206 H112.0 V112.0"/></circle>
+</svg>

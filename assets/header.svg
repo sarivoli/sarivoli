@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Arivoli S, Lead, Build, Deliver">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+      <animate attributeName="x1" values="0;0.6;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;1.6;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="round"><rect width="1200" height="260" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+
+    <!-- drifting glow orbs -->
+    <circle r="90" fill="#38bdf8" opacity="0.10">
+      <animate attributeName="cx" values="140;260;140" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="60;110;60" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="120" fill="#a78bfa" opacity="0.10">
+      <animate attributeName="cx" values="1020;900;1020" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="90;40;90" dur="10s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- twinkling dots -->
+    <g fill="#e0f2fe">
+      <circle cx="90" cy="40" r="2"><animate attributeName="opacity" values="0.1;1;0.1" dur="3s" repeatCount="indefinite"/></circle>
+      <circle cx="330" cy="26" r="1.5"><animate attributeName="opacity" values="0.1;1;0.1" dur="4s" begin="0.8s" repeatCount="indefinite"/></circle>
+      <circle cx="610" cy="44" r="2"><animate attributeName="opacity" values="0.1;1;0.1" dur="3.5s" begin="1.4s" repeatCount="indefinite"/></circle>
+      <circle cx="860" cy="30" r="1.5"><animate attributeName="opacity" values="0.1;1;0.1" dur="5s" begin="0.3s" repeatCount="indefinite"/></circle>
+      <circle cx="1110" cy="52" r="2"><animate attributeName="opacity" values="0.1;1;0.1" dur="3.2s" begin="2s" repeatCount="indefinite"/></circle>
+      <circle cx="450" cy="70" r="1.5"><animate attributeName="opacity" values="0.1;1;0.1" dur="4.4s" begin="1s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- title -->
+    <text x="600" y="118" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="800" fill="url(#title)" opacity="0">
+      Arivoli S
+      <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" from="0 18" to="0 0" dur="1.2s" fill="freeze"/>
+    </text>
+    <text x="600" y="162" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" letter-spacing="8" fill="#cbd5e1" opacity="0">
+      LEAD  •  BUILD  •  DELIVER
+      <animate attributeName="opacity" from="0" to="1" begin="0.8s" dur="1.2s" fill="freeze"/>
+    </text>
+
+    <!-- layered waves -->
+    <g>
+      <path fill="#38bdf8" opacity="0.30" d="M0 205 C150 175 300 235 450 205 S750 175 900 205 S1050 235 1200 205 S1500 175 1650 205 S1800 235 1950 205 S2250 175 2400 205 V260 H0 Z">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="14s" repeatCount="indefinite"/>
+      </path>
+      <path fill="#a78bfa" opacity="0.35" d="M0 220 C150 245 300 195 450 220 S750 245 900 220 S1050 195 1200 220 S1500 245 1650 220 S1800 195 1950 220 S2250 245 2400 220 V260 H0 Z">
+        <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="10s" repeatCount="indefinite"/>
+      </path>
+      <path fill="#f472b6" opacity="0.30" d="M0 238 C150 218 300 258 450 238 S750 218 900 238 S1050 258 1200 238 S1500 218 1650 238 S1800 258 1950 238 S2250 218 2400 238 V260 H0 Z">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="7s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+</svg>
