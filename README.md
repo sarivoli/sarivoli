@@ -3,39 +3,63 @@
 </p>
 
 <h1 align="center">Arivoli S</h1>
-<h3 align="center">AI Product & Delivery Leader · Building the agents, skills and systems that make teams ship faster</h3>
 
 <p align="center">
-  <b>Lead • Build • Deliver</b><br/>
-  I turn AI from a demo into a repeatable way of working, with a human approving every step.
+  <b>AI Product & Delivery Leader</b><br/>
+  I build the agents, skills and tools that make teams ship faster, with a human approving every step.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sarivoli/"><img src="https://img.shields.io/badge/LinkedIn-Arivoli%20S-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.youtube.com/winarivoli"><img src="https://img.shields.io/badge/YouTube-WinArivoli-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://www.arivoli.in"><img src="https://img.shields.io/badge/Blog-arivoli.in-F57C00?style=for-the-badge&logo=rss&logoColor=white" alt="Blog"/></a>
+  <a href="https://www.arivoli.in/tools"><img src="https://img.shields.io/badge/Tools-arivoli.in%2Ftools-7C3AED?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Tools"/></a>
   <a href="mailto:arivoli@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-166534?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
+<p align="center">
+  <a href="#-ai-projects">AI Projects</a> ·
+  <a href="#-tools--extensions">Tools & Extensions</a> ·
+  <a href="#-certification">Certification</a> ·
+  <a href="#-how-i-lead-ai-adoption">How I Lead</a> ·
+  <a href="#-tech--platforms">Tech</a> ·
+  <a href="#-lets-collaborate">Collaborate</a>
 </p>
 
 ---
 
-## 👋 Hi, I'm Arivoli
+## 👋 About
 
-I lead product and delivery, and I **build the AI systems my teams actually use**.
+Most AI talk stops at a chat window. I work on the harder part: wiring **agents, skills and automation into the real software delivery lifecycle** (Jira, Git, CI, review, release and communication) so the result is **predictable, auditable and owned by people**.
 
-Most AI talk stops at a chat window. I work on the harder part: wiring agents, skills and
-automation into the real software delivery lifecycle (Jira, Git, CI, code review, release and
-communication) so the result is **predictable, auditable and owned by people**.
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
 
-| | |
-|---|---|
-| 🧭 **Lead** | Owning outcomes across multi-team, multi-client programs and setting the operating model for AI-assisted delivery |
-| 🛠 **Build** | Shipping open-source agents, skills and internal products, not slideware |
-| 🚀 **Deliver** | Quality gates, human approval checkpoints and release discipline so AI speed does not cost quality |
+### 🧭 Lead
+Owning outcomes across multi-team, multi-client programs and setting the operating model for AI-assisted delivery.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🛠 Build
+Shipping open-source agents, skills and everyday developer tools, not slideware.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🚀 Deliver
+Quality gates, approval checkpoints and release discipline, so AI speed never costs quality.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🤖 AI Projects (open source)
+## 🤖 AI Projects
+
+Open source, public and free to use.
 
 <table>
 <tr>
@@ -48,16 +72,12 @@ communication) so the result is **predictable, auditable and owned by people**.
   <img src="https://raw.githubusercontent.com/sarivoli/sdlc-ai-toolkit/main/docs/assets/banner.png" alt="SDLC AI Toolkit" width="100%"/>
 </a>
 
-Agents, skills and templates that make **GitHub Copilot in VS Code** run your team's SDLC across
-**many repositories at once**. Give it a ticket key and it reads the ticket, analyses impact,
-plans, **waits for your approval**, implements, runs the quality gate, makes disciplined commits,
-opens linked GitLab MRs and updates Jira.
+Agents, skills and templates that make **GitHub Copilot in VS Code** run your team's SDLC across **many repositories at once**. Give it a ticket key and it reads the ticket, analyses impact, plans, **waits for your approval**, implements, runs the quality gate, makes disciplined commits, opens linked GitLab MRs and updates Jira.
 
-- 7 agents and 11 skills covering the full ticket lifecycle
-- Human checkpoints before editing, pushing or touching Jira. Nothing is merged or force-pushed
+- 7 agents and 11 skills across the ticket lifecycle
+- Human checkpoints before editing, pushing or touching Jira
 - Full-stack impact analysis and QA hand-off notes
-- Automatic work journal with daily, weekly and monthly reports
-- Config-driven quality gate: missing tools are reported as missing, never as passed
+- Work journal with daily, weekly and monthly reports
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?logo=githubcopilot&logoColor=white)
@@ -65,7 +85,7 @@ opens linked GitLab MRs and updates Jira.
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?logo=gitlab&logoColor=white)
 ![MIT](https://img.shields.io/badge/license-MIT-16A34A)
 
-**[⭐ View the repo](https://github.com/sarivoli/sdlc-ai-toolkit)** · **[▶ Trailer](https://youtu.be/7ZHeev0Klwc)**
+**[⭐ Repo](https://github.com/sarivoli/sdlc-ai-toolkit)** · **[▶ Trailer](https://youtu.be/7ZHeev0Klwc)**
 
 </td>
 <td width="50%" valign="top">
@@ -77,13 +97,11 @@ opens linked GitLab MRs and updates Jira.
   <img src="https://raw.githubusercontent.com/sarivoli/social-post-skill/main/docs/assets/banner.jpg" alt="social-post skill" width="100%"/>
 </a>
 
-A **Claude Code skill** that turns a topic, project or release into a full content package in
-your voice: X thread, LinkedIn post or carousel, three posters, YouTube Short or video plan,
-animated comic trailer and a Wix blog article, saved as **Buffer and Wix drafts**.
+A **Claude Code skill** that turns a topic, project or release into a full content package in your voice: X thread, LinkedIn post or carousel, three posters, YouTube Short plan, animated comic trailer and a Wix blog article, saved as **Buffer and Wix drafts**.
 
-- A checker rejects emojis, em dashes and the usual AI tells before anything is saved
-- Intake cards and a brief you approve before any work starts
-- Four house poster styles and thumbnail style picker
+- A checker rejects emojis, em dashes and the usual AI tells
+- Intake cards and a brief you approve before work starts
+- Four house poster styles and a thumbnail style picker
 - **Never auto-publishes, schedules or queues**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
@@ -91,36 +109,132 @@ animated comic trailer and a Wix blog article, saved as **Buffer and Wix drafts*
 ![Buffer](https://img.shields.io/badge/Buffer-drafts%20only-231F20?logo=buffer&logoColor=white)
 ![MIT](https://img.shields.io/badge/license-MIT-16A34A)
 
-**[⭐ View the repo](https://github.com/sarivoli/social-post-skill)** · **[▶ Trailer](https://youtube.com/shorts/4v3MD96O6Lk)** · **[📝 Blog post](https://www.arivoli.in/post/socialpostskill)**
+**[⭐ Repo](https://github.com/sarivoli/social-post-skill)** · **[▶ Trailer](https://youtube.com/shorts/4v3MD96O6Lk)** · **[📝 Blog](https://www.arivoli.in/post/socialpostskill)**
 
 </td>
 </tr>
 </table>
 
-> **The pattern behind both:** AI does the heavy lifting, a human stays in control of every
-> irreversible step, and the output lands somewhere a team can review it.
+> **The pattern behind both:** AI does the heavy lifting, a human controls every irreversible step, and the output lands somewhere a team can review it.
 
 ---
 
-## 🧱 Delivery Products I Built
+## 🧩 Tools & Extensions
 
-Internal platforms that grew out of real execution problems.
+Everyday productivity tools for the browser and VS Code. Full catalogue at **[arivoli.in/tools](https://www.arivoli.in/tools)**.
 
-| Product | What it does | Link |
-|---|---|---|
-| **MarkDeck** | Markdown to professional slide decks. Built for developers, CI/CD friendly | [Release notes](https://github.com/sarivoli/common/blob/main/markdeck/RELEASE_NOTES.md) |
-| **Ticket360** | Delivery intelligence layer on Jira: JQL pivots, sprint health, risk and slippage views for leadership | [Release notes](https://github.com/sarivoli/common/blob/main/Ticket360/RELEASE_NOTES.md) |
-| **NoteWithVS** | Markdown note manager for VS Code, so context lives with the code | [Notes](https://github.com/sarivoli/common/tree/main/notewithvs) |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+#### 🎫 Ticket360
+![Browser](https://img.shields.io/badge/Chrome%20extension-4285F4?logo=googlechrome&logoColor=white)
+
+Delivery intelligence on top of Jira: time-saving features and productivity tools right in your browser.
+
+**[Tell me more →](https://www.arivoli.in/ticket360)**
+
+</td>
+<td width="33%" valign="top">
+
+#### 🔁 DevLoop
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
+
+Unified development workflow and workspace orchestration inside the VS Code editor.
+
+**[Learn more →](https://www.arivoli.in/devloop)**
+
+</td>
+<td width="33%" valign="top">
+
+#### 📝 Note with VS
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
+
+Turns VS Code into a productivity powerhouse for notes, so context lives with your code.
+
+**[Learn more →](https://www.arivoli.in/notewithvs)**
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+#### 🎞 MarkDeck
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
+
+Instantly turns Markdown notes into animated, themed HTML slide decks. Code your presentations.
+
+**[Learn more →](https://www.arivoli.in/markdeck)**
+
+</td>
+<td width="33%" valign="top">
+
+#### 📅 SprintCraft
+![Browser](https://img.shields.io/badge/Browser%20extension-4285F4?logo=googlechrome&logoColor=white)
+
+Agile calendar engine that turns rules into conflict-free sprint, ceremony and holiday calendars.
+
+**[Learn more →](https://www.arivoli.in/sprintcraft)**
+
+</td>
+<td width="33%" valign="top">
+
+#### 🏠 EMI Calculator
+![Web](https://img.shields.io/badge/Web%20tool-16A34A?logo=googlechrome&logoColor=white)
+
+Plan a home loan: EMI, interest and amortization schedules with interactive charts.
+
+**[Learn more →](https://www.arivoli.in/post/home-loan-emi-tenure-how-to-choose)**
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🎓 Certification
+
+<table>
+<tr>
+<td width="140" align="center" valign="middle">
+
+<a href="https://www.credly.com/badges/fa92f7f5-6ff6-42de-99fa-916b8fca7aec">
+  <img src="https://raw.githubusercontent.com/sarivoli/sarivoli/main/assets/psk1-badge.png" alt="Professional Scrum with Kanban I (PSK I) badge" width="120"/>
+</a>
+
+</td>
+<td valign="middle">
+
+### Professional Scrum™ with Kanban I (PSK I)
+**Issued by Scrum.org**
+
+Demonstrates a fundamental understanding of how Kanban practices can be introduced to Scrum Teams without changing Scrum, and the benefits teams gain from Scrum with Kanban.
+
+[![Verify on Credly](https://img.shields.io/badge/Verify%20on-Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/badges/fa92f7f5-6ff6-42de-99fa-916b8fca7aec)
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🧭 How I Lead AI Adoption
 
+```mermaid
+flowchart LR
+    A[Real workflow<br/>ticket to release] --> B[Encode standards<br/>agents, skills, templates]
+    B --> C{Human gate<br/>approve plan}
+    C -->|approved| D[AI builds<br/>and tests]
+    D --> E[Quality gate<br/>+ review]
+    E --> F[Ship and report<br/>journal, summary, MRs]
+    F -.->|learn and iterate| A
+```
+
 1. **Start from a real workflow**, not a tool. Find the ticket-to-release steps that burn the most time.
 2. **Encode the team's standards** as agents, skills and templates so quality is built in.
 3. **Keep humans at the gates.** Plan approval, per-repo confirmation, no auto-publish, no auto-merge.
 4. **Measure and report.** Work journals, quality gates and consolidated summaries make AI work visible.
-5. **Ship it open and evolve it.** Versioned releases, release notes and public demos.
+5. **Ship it and evolve it.** Versioned releases, public demos and open source.
 
 > *"Great delivery is not about heroics. It is about systems, ownership, and discipline."*
 
@@ -149,18 +263,34 @@ Internal platforms that grew out of real execution problems.
 
 ## ✍️ Thought Leadership
 
-I write and speak about AI in delivery, engineering productivity, release governance and
-leading teams through execution.
+I write and speak about AI in delivery, engineering productivity, release governance and leading teams through execution.
 
-- 🌐 **Blog:** [arivoli.in](https://www.arivoli.in)
-- 📺 **YouTube** (demos, trailers, walkthroughs): [WinArivoli](https://www.youtube.com/winarivoli)
-- 💼 **LinkedIn** (leadership insights, delivery wins): [sarivoli](https://www.linkedin.com/in/sarivoli/)
+<table>
+<tr>
+<td width="33%" align="center">
+
+**🌐 Blog**<br/>
+[arivoli.in](https://www.arivoli.in)
+
+</td>
+<td width="33%" align="center">
+
+**📺 YouTube**<br/>
+[WinArivoli](https://www.youtube.com/winarivoli)
+
+</td>
+<td width="33%" align="center">
+
+**💼 LinkedIn**<br/>
+[sarivoli](https://www.linkedin.com/in/sarivoli/)
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🤝 Let's Collaborate
-
-I am open to:
 
 - AI-assisted delivery and SDLC transformation
 - Product partnerships and advisory on execution excellence
