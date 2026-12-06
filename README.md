@@ -1,9 +1,12 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sarivoli/sarivoli/main/assets/header.svg" alt="Arivoli S | Lead • Build • Deliver" width="100%"/>
+  <img src="https://github.com/sarivoli/sarivoli/blob/da23e8ae602e5599c3559a8af8c5175b96d639b8/arivoli.png" alt="Arivoli S | Lead • Build • Deliver" />
 </p>
 
+<h1 align="center">Arivoli S</h1>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sarivoli/sarivoli/main/assets/typing.svg" alt="AI Product &amp; Delivery Leader. I build agents, skills and tools that help teams ship faster with a human approving every step." width="900"/>
+  <b>AI Product & Delivery Leader</b><br/>
+  I build the agents, skills and tools that make teams ship faster, with a human approving every step.
 </p>
 
 <p align="center">
@@ -23,7 +26,7 @@
   <a href="#-lets-collaborate">Collaborate</a>
 </p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/sarivoli/sarivoli/main/assets/divider.svg" alt="" width="100%"/></p>
+---
 
 ## 👋 About
 
@@ -52,7 +55,7 @@ Quality gates, approval checkpoints and release discipline, so AI speed never co
 </tr>
 </table>
 
-<p align="center"><img src="https://raw.githubusercontent.com/sarivoli/sarivoli/main/assets/divider.svg" alt="" width="100%"/></p>
+---
 
 ## 🤖 AI Projects
 
@@ -114,7 +117,7 @@ A **Claude Code skill** that turns a topic, project or release into a full conte
 
 > **The pattern behind both:** AI does the heavy lifting, a human controls every irreversible step, and the output lands somewhere a team can review it.
 
-<p align="center"><img src="https://raw.githubusercontent.com/sarivoli/sarivoli/main/assets/divider.svg" alt="" width="100%"/></p>
+---
 
 ## 🧩 Tools & Extensions
 
@@ -199,7 +202,7 @@ Plan a home loan: EMI, interest and amortization schedules with interactive char
 </tr>
 </table>
 
-<p align="center"><img src="https://raw.githubusercontent.com/sarivoli/sarivoli/main/assets/divider.svg" alt="" width="100%"/></p>
+---
 
 ## 🎓 Certification
 
@@ -225,13 +228,19 @@ Demonstrates a fundamental understanding of how Kanban practices can be introduc
 </tr>
 </table>
 
-<p align="center"><img src="https://raw.githubusercontent.com/sarivoli/sarivoli/main/assets/divider.svg" alt="" width="100%"/></p>
+---
 
 ## 🧭 How I Lead AI Adoption
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sarivoli/sarivoli/main/assets/pipeline.svg" alt="Real workflow, encode standards, human gate, AI builds, quality gate, ship and report, then learn and iterate" width="100%"/>
-</p>
+```mermaid
+flowchart LR
+    A[Real workflow<br/>ticket to release] --> B[Encode standards<br/>agents, skills, templates]
+    B --> C{Human gate<br/>approve plan}
+    C -->|approved| D[AI builds<br/>and tests]
+    D --> E[Quality gate<br/>+ review]
+    E --> F[Ship and report<br/>journal, summary, MRs]
+    F -.->|learn and iterate| A
+```
 
 1. **Start from a real workflow**, not a tool. Find the ticket-to-release steps that burn the most time.
 2. **Encode the team's standards** as agents, skills and templates so quality is built in.
@@ -241,7 +250,7 @@ Demonstrates a fundamental understanding of how Kanban practices can be introduc
 
 > *"Great delivery is not about heroics. It is about systems, ownership, and discipline."*
 
-<p align="center"><img src="https://raw.githubusercontent.com/sarivoli/sarivoli/main/assets/divider.svg" alt="" width="100%"/></p>
+---
 
 ## 🛠 Tech & Platforms
 
@@ -262,7 +271,7 @@ Demonstrates a fundamental understanding of how Kanban practices can be introduc
 - **Delivery & governance:** Sprint and release governance, quality gates, risk and escalation models
 - **Domains:** Enterprise healthcare systems, compliance-driven platforms, workflow automation
 
-<p align="center"><img src="https://raw.githubusercontent.com/sarivoli/sarivoli/main/assets/divider.svg" alt="" width="100%"/></p>
+---
 
 ## ✍️ Thought Leadership
 
@@ -291,7 +300,7 @@ I write and speak about AI in delivery, engineering productivity, release govern
 </tr>
 </table>
 
-<p align="center"><img src="https://raw.githubusercontent.com/sarivoli/sarivoli/main/assets/divider.svg" alt="" width="100%"/></p>
+---
 
 ## 🤝 Let's Collaborate
 
@@ -302,7 +311,7 @@ I write and speak about AI in delivery, engineering productivity, release govern
 
 📩 [arivoli@gmail.com](mailto:arivoli@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/sarivoli/)
 
-<p align="center"><img src="https://raw.githubusercontent.com/sarivoli/sarivoli/main/assets/divider.svg" alt="" width="100%"/></p>
+---
 
 <p align="center">
   <b>From Vision to Impact. From Plan to Delivery.</b><br/>
