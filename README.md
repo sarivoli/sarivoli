@@ -127,8 +127,10 @@ Everyday productivity tools for the browser and VS Code. Full catalogue at **[ar
 <tr>
 <td width="33%" valign="top">
 
-#### 🎫 Ticket360
-![Browser](https://img.shields.io/badge/Chrome%20extension-4285F4?logo=googlechrome&logoColor=white)
+<a href="https://www.arivoli.in/ticket360"><img src="https://raw.githubusercontent.com/sarivoli/common/main/products/Ticket360/assets/ticket360_logo.png" alt="Ticket360 logo" height="64"/></a>
+
+#### Ticket360
+![Browser extension](https://img.shields.io/badge/Browser%20extension-4285F4)
 
 Delivery intelligence on top of Jira: time-saving features and productivity tools right in your browser.
 
@@ -137,7 +139,9 @@ Delivery intelligence on top of Jira: time-saving features and productivity tool
 </td>
 <td width="33%" valign="top">
 
-#### 🔁 DevLoop
+<a href="https://www.arivoli.in/devloop"><img src="https://raw.githubusercontent.com/sarivoli/common/main/products/devloop/assets/devloop_logo.png" alt="DevLoop logo" height="64"/></a>
+
+#### DevLoop
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
 
 Unified development workflow and workspace orchestration inside the VS Code editor.
@@ -147,7 +151,9 @@ Unified development workflow and workspace orchestration inside the VS Code edit
 </td>
 <td width="33%" valign="top">
 
-#### 📝 Note with VS
+<a href="https://www.arivoli.in/notewithvs"><img src="https://raw.githubusercontent.com/sarivoli/common/main/products/notewithvs/assets/logo.png" alt="Note with VS logo" height="64"/></a>
+
+#### Note with VS
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
 
 Turns VS Code into a productivity powerhouse for notes, so context lives with your code.
@@ -159,7 +165,9 @@ Turns VS Code into a productivity powerhouse for notes, so context lives with yo
 <tr>
 <td width="33%" valign="top">
 
-#### 🎞 MarkDeck
+<a href="https://www.arivoli.in/markdeck"><img src="https://raw.githubusercontent.com/sarivoli/common/main/products/markdeck/assets/logo.png" alt="MarkDeck logo" height="64"/></a>
+
+#### MarkDeck
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
 
 Instantly turns Markdown notes into animated, themed HTML slide decks. Code your presentations.
@@ -169,8 +177,10 @@ Instantly turns Markdown notes into animated, themed HTML slide decks. Code your
 </td>
 <td width="33%" valign="top">
 
-#### 📅 SprintCraft
-![Browser](https://img.shields.io/badge/Browser%20extension-4285F4?logo=googlechrome&logoColor=white)
+<a href="https://www.arivoli.in/sprintcraft"><img src="https://raw.githubusercontent.com/sarivoli/common/main/products/sprintcraft/assets/SprintCraft_logo.png" alt="SprintCraft logo" height="64"/></a>
+
+#### SprintCraft
+![Browser extension](https://img.shields.io/badge/Browser%20extension-4285F4)
 
 Agile calendar engine that turns rules into conflict-free sprint, ceremony and holiday calendars.
 
@@ -179,8 +189,10 @@ Agile calendar engine that turns rules into conflict-free sprint, ceremony and h
 </td>
 <td width="33%" valign="top">
 
-#### 🏠 EMI Calculator
-![Web](https://img.shields.io/badge/Web%20tool-16A34A?logo=googlechrome&logoColor=white)
+<a href="https://www.arivoli.in/post/home-loan-emi-tenure-how-to-choose"><img src="https://raw.githubusercontent.com/sarivoli/common/main/assets/branding/arivoli-in-logo.png" alt="arivoli.in logo" height="64"/></a>
+
+#### EMI Calculator
+![Web](https://img.shields.io/badge/Web%20tool-16A34A)
 
 Plan a home loan: EMI, interest and amortization schedules with interactive charts.
 
